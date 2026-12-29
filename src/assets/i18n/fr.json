@@ -370,6 +370,10 @@
       "description": "Vous pouvez toujours modifier vos préférences dans les paramètres"
     },
     "wallet-address": {
+      "bridge_setting": "Afficher le pont depuis Base via Bitpont à la réception d’ETH sur Ethereum",
+      "bridge_error": "Impossible de mettre à jour le paramètre du pont. Réessayez.",
+      "bridge_notice": "Vos ETH sont sur Base ? Un envoi direct les laisse sur Base. Sur Bitpont, vérifiez que l’adresse de réception sur Ethereum correspond à celle ci-dessus et consultez les frais de Bitpont et du réseau. Ne saisissez jamais votre phrase de récupération.",
+      "bridge_review": "Voir le pont sur Bitpont",
       "title": "Adresse du compte",
       "address_label": "Adresse",
       "done_label": "Fait"

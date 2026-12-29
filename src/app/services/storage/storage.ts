@@ -68,6 +68,7 @@ export enum WalletStorageKey {
   FIAT_CURRENCY = 'FIAT_CURRENCY',
   ISOLATED_MODULES_ONBOARDING_DISABLED = 'ISOLATED_MODULES_ONBOARDING_DISABLED',
   KNOX_BANNER_DISABLED = 'KNOX_BANNER_DISABLED',
+  RECEIVE_ETH_FROM_BASE = 'RECEIVE_ETH_FROM_BASE',
   BALANCE_HIDDEN = 'BALANCE_HIDDEN'
 }
 
@@ -96,6 +97,7 @@ interface WalletStorageKeyReturnType {
   [WalletStorageKey.FIAT_CURRENCY]: FiatCurrencyType | undefined
   [WalletStorageKey.ISOLATED_MODULES_ONBOARDING_DISABLED]: boolean
   [WalletStorageKey.KNOX_BANNER_DISABLED]: boolean
+  [WalletStorageKey.RECEIVE_ETH_FROM_BASE]: boolean
   [WalletStorageKey.BALANCE_HIDDEN]: boolean
 }
 
@@ -120,6 +122,7 @@ const defaultValues: WalletStorageKeyReturnDefaults = {
   [WalletStorageKey.FIAT_CURRENCY]: undefined,
   [WalletStorageKey.ISOLATED_MODULES_ONBOARDING_DISABLED]: false,
   [WalletStorageKey.KNOX_BANNER_DISABLED]: false,
+  [WalletStorageKey.RECEIVE_ETH_FROM_BASE]: false,
   [WalletStorageKey.BALANCE_HIDDEN]: false
 }
 

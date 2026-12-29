@@ -10,6 +10,19 @@
 </ion-header>
 <ion-content>
   <ion-item>
+    <ion-toggle
+      #baseBridge
+      [checked]="receiveFromBase"
+      [disabled]="updatingBridge"
+      (ionChange)="toggleBaseBridge(baseBridge)"
+      class="ion-text-wrap"
+    >
+      {{ 'wallet-address.bridge_setting' | translate }}
+    </ion-toggle>
+  </ion-item>
+  <p *ngIf="bridgeSettingError" role="alert" class="ion-padding-horizontal">{{ 'wallet-address.bridge_error' | translate }}</p>
+
+  <ion-item>
     <ion-toggle [checked]="useMtPerelin" (ionChange)="toggleUseMtPerelin($event)" slot="end">{{ 'settings.trading_settings.mtpelerin' | translate }}</ion-toggle>
   </ion-item>
 

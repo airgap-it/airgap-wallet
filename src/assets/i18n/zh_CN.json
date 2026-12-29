@@ -370,6 +370,10 @@
       "description": "您随时可以在设置中更改您的偏好"
     },
     "wallet-address": {
+      "bridge_setting": "在以太坊接收 ETH 时显示 Bitpont 的 Base 跨链桥",
+      "bridge_error": "无法更新跨链桥设置。请重试。",
+      "bridge_notice": "ETH 在 Base 上？直接转账后，ETH 仍会留在 Base 网络。请在 Bitpont 上核对以太坊收款地址与上方地址是否一致，并查看Bitpont 费用和燃料费。切勿输入助记词。",
+      "bridge_review": "在 Bitpont 查看跨链桥",
       "title": "帐户地址",
       "address_label": "地址",
       "done_label": "完成"

@@ -374,6 +374,10 @@
     "description": "You can always change your preference in the settings"
   },
   "wallet-address": {
+    "bridge_setting": "Show Bitpont’s Base bridge when receiving ETH on Ethereum",
+    "bridge_error": "Could not update the bridge setting. Try again.",
+    "bridge_notice": "Have ETH on Base? Sending it directly leaves it on Base. On Bitpont, verify the Ethereum recipient against the address above and check Bitpont fees and gas. Never enter your recovery phrase.",
+    "bridge_review": "Review bridge on Bitpont",
     "title": "Account Address",
     "address_label": "Address",
     "done_label": "Done"

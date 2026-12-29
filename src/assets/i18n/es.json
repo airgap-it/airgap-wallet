@@ -370,6 +370,10 @@
     "description": "Siempre puedes cambiar tu preferencia en la configuración"
   },
   "wallet-address": {
+    "bridge_setting": "Mostrar el puente de Bitpont desde Base al recibir ETH en Ethereum",
+    "bridge_error": "No se pudo actualizar la opción del puente. Inténtalo de nuevo.",
+    "bridge_notice": "¿Tienes ETH en Base? Un envío directo los deja en Base. En Bitpont, comprueba que la dirección de destino en Ethereum sea la indicada arriba y revisa las comisiones de Bitpont y el gas. Nunca introduzcas tu frase de recuperación.",
+    "bridge_review": "Ver puente en Bitpont",
     "title": "Direccion de cuenta",
     "address_label": "Dirección",
     "done_label": "Hecho"
