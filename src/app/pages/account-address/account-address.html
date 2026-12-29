@@ -38,6 +38,15 @@
     <ion-row class="ion-justify-content-center ion-padding-bottom">
       <airgap-qr [qrdata]="wallet.receivingPublicAddress" [size]="240"></airgap-qr>
     </ion-row>
+    <ion-row *ngIf="canBridgeFromBase" class="bridge-option">
+      <ion-col size="12">
+        <p>{{ 'wallet-address.bridge_notice' | translate }}</p>
+        <ion-button expand="block" fill="outline" (click)="reviewBaseBridge()">
+          {{ 'wallet-address.bridge_review' | translate }}
+          <ion-icon slot="end" name="open-outline"></ion-icon>
+        </ion-button>
+      </ion-col>
+    </ion-row>
   </ion-grid>
   <ion-fab vertical="bottom" horizontal="end" slot="fixed">
     <ion-button shape="round" color="primary" (click)="done()">{{ 'wallet-address.done_label' | translate }}</ion-button>
